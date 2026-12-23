@@ -1,12 +1,12 @@
-# \# AICT Lab Work Portfolio — 2026
+# &#x20;AICT Lab Work Portfolio — 2026
 
-# \* \*Name:\* Muhammad Shayan Mehdi  
+# Name Muhammad Shayan Mehdi
 
-# \* \*Registration Number:\* 2026-CE-37  
+# \* \*Registration Number:\* 2026-CE-37
 
-# \* \*Subject:\* Applications of Information \& Communication Technologies (CMPE-113L)  
+# \* \*Subject:\* Applications of Information \& Communication Technologies (CMPE-113L)
 
-# \* \*Institution:\* Department of Computer Engineering, UET Lahore  
+# \* \*Institution:\* Department of Computer Engineering, UET Lahore
 
 # 
 
@@ -20,7 +20,7 @@
 
 # \### 📁 1. MS Word (Ms Word)
 
-# \* \*Lab\_Task\_1:\* 
+# \* \*Lab\_Task\_1:\*
 
 # &#x20; \* \*HOD Application:\* Composed and properly formatted a formal request letter addressed to the Head of Department regarding a section change.
 
@@ -32,13 +32,13 @@
 
 # \### 📁 2. MS Excel (Ms Excel)
 
-# \* \*Lab\_Task\_2(i) — Statistical Functions \& Charts:\* 
+# \* \*Lab\_Task\_2(i) — Statistical Functions \& Charts:\*
 
 # &#x20; \* Calculated key statistical metrics (SUM, MAX, MIN, AVERAGE, MEDIAN, and STDEVA) across sample numerical datasets.
 
 # &#x20; \* Built Bar and Pie charts to visually represent monthly expenditure trends.
 
-# \* \*Lab\_Task\_2(ii) — Conditional Logic \& Formatting:\* 
+# \* \*Lab\_Task\_2(ii) — Conditional Logic \& Formatting:\*
 
 # &#x20; \* Processed employee salary tables using COUNTIF, COUNTIFS, SUMIF, and AVERAGEIF formulas.
 
@@ -48,23 +48,23 @@
 
 # \### 📁 3. Snap! Berkeley Programming (Snap Programming)
 
-# \* \*Lab\_Task\_3 — Geometric Drawing \& Loops:\* 
+# \* \*Lab\_Task\_3 — Geometric Drawing \& Loops:\*
 
 # &#x20; \* Used Motion and Pen tools to render polygons (squares, pentagons, heptagons) and generated nested-loop spiral patterns for the bonus challenge.
 
-# \* \*Lab\_Task\_4(i) — Custom Blocks \& Random Motion:\* 
+# \* \*Lab\_Task\_4(i) — Custom Blocks \& Random Motion:\*
 
 # &#x20; \* Designed custom blocks (Draw a polygon, Draw Square leaved flower) and scripted sprites with randomized movement and racing behavior.
 
-# \* \*Lab\_Task\_4(ii) — Decision Making \& Operators:\* 
+# \* \*Lab\_Task\_4(ii) — Decision Making \& Operators:\*
 
 # &#x20; \* Programmed custom utility blocks to check Even/Odd numbers, classify temperatures, perform basic arithmetic (+, -, \*, /), and identify leap years.
 
-# \* \*Lab\_Task\_5 — Loops \& Interactive Applications:\* 
+# \* \*Lab\_Task\_5 — Loops \& Interactive Applications:\*
 
 # &#x20; \* Developed multiple interactive scripts including a random step tracker, continuous sum calculator, tiered Number Guessing Game, budget manager, multiplication table printer, and a 5-digit sum finder.
 
-# \* \*Lab\_Task\_6 — Lists \& Data Handling:\* 
+# \* \*Lab\_Task\_6 — Lists \& Data Handling:\*
 
 # &#x20; \* Applied list operations (map, keep items), created an acronym builder and longest-word detector, and implemented an interactive \*Library Management System\* (Add, Delete, Modify, and Borrow books).
 
